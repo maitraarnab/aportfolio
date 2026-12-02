@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Arnab Maitra",
-    "description": "Arnab Maitra is an independent researcher, passionate in working at the crossroads of AI and healthcare, with a focus on responsible technology, and building trustworthy AI systems.",
+    "description": "Arnab Maitra is an independent research scholar, passionate in working at the crossroads of AI and healthcare, with a focus on responsible technology, and building trustworthy AI systems.",
     "keywords": "Arnab Maitra, Artificial Intelligence, Machine Learning, Deep Learning, Computer Vision, Ethics, Bias & Trustworthy AI, Biomedical AI in Healthcare, Explainable AI in Digital Forensics",
     "author": "Arnab Maitra",
     "ogTitle": "Arnab Maitra",
-    "ogDescription": "Independence Researcher, Artificial Intelligence and Machine Learning.",
+    "ogDescription": "Independence Research Scholar, Artificial Intelligence and Machine Learning.",
     "themeColor": "#0b0d12"
   },
   "nav": [
@@ -78,7 +78,7 @@
   "hero": {
     "greeting": "Hello, I am",
     "name": "Arnab Maitra",
-    "tagline": "Independent researcher, passionate in working at the crossroads of AI and healthcare, with a focus on responsible technology, and building trustworthy AI systems.",
+    "tagline": "Independent research scholar, passionate in working at the crossroads of AI and healthcare, with a focus on responsible technology, and building trustworthy AI systems.",
     "photo": "Scholar DP.png",
     "photoAlt": "Arnab Maitra",
     "social": [
@@ -138,13 +138,13 @@
     "eyebrow": "Get to know me",
     "title": "About Me",
     "paragraphs": [
-      "I am Arnab Maitra, a budding researcher in Artificial Intelligence and Machine Learning, interested in developing intelligent systems that are reliable, interpretable, and useful in real-world settings. My research interests span AI, Healthcare, and Security, with a focus on Computer Vision, Vision Transformers, Explainable AI, Trustworthy AI, Ethical AI, Biomedical AI, and Digital Forensics.",
+      "I am Arnab Maitra, an independent research scholar in the field of Artificial Intelligence and Machine Learning, interested in developing intelligent systems that are reliable, interpretable, and useful in real-world settings. My research interests span AI, Healthcare, and Security, with a focus on Computer Vision, Vision Transformers, Explainable AI, Trustworthy AI, Ethical AI, Biomedical AI, and Digital Forensics.",
       "I completed my M.Tech. from NITTTR Kolkata in 2026 under Prof. Chandan Chakraborty, following my B.Tech. from Asansol Engineering College in 2024 under Dr. Vedatrayee Chatterjee. During my B.Tech., I also worked briefly as a Research Intern at NIT Jamshedpur under Dr. Dinesh Kumar. My work is driven by questions around how AI makes decisions, how those decisions can be understood, and how AI can become more trustworthy, privacy-aware, and responsible. I am always open to connecting with researchers and practitioners who share these interests."
     ],
     "facts": [
       {
         "label": "Current Role",
-        "value": "Researcher"
+        "value": "Research Scholar"
       },
       {
         "label": "Field of Research",
